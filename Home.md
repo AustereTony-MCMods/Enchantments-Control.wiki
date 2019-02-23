@@ -4,7 +4,6 @@ _Supported MC versions: 1.12.2_
 
 Features
 -----
-With EC you can:
 
 * **Disable Enchantment**
 
