@@ -6,7 +6,7 @@ Features
 -----
 With EC you can:
 
-* **Disable enchantment**
+* **Disable Enchantment**
 
 Make enchantment unobtainable in survival mode.
 
@@ -43,3 +43,8 @@ Overwrite or expand enchantment incompatibility settings.
 Overwrite or add custom items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
 
 All according properties managed via json config, which will be created in mod configuration folder after first game start.
+
+Navigation
+-----
+
+[User Guide]()
