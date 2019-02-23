@@ -7,7 +7,7 @@ _Supported MC versions: 1.12.2_
 Features
 -----
 
-* **Disable Enchantment**
+* **Disabling Enchantments**
 
 Make enchantment unobtainable in survival mode.
 
@@ -15,11 +15,11 @@ Make enchantment unobtainable in survival mode.
 
 Set custom name, it can be easily localized for any language without editing .lang files.
 
-* **Rarity Changing**
+* **Rarity Management**
 
 Change chances to obtain enchantment at enchantment table.
 
-* **Levels Changing** 
+* **Levels Management** 
 
 Manage enchantment levels. You able to increase or decrease level amount. New levels will be fully supported (available in creative tab, can be aquired at enchanted table, stacked at anvil). 
 
@@ -27,11 +27,11 @@ Manage enchantment levels. You able to increase or decrease level amount. New le
 
 Setup custom expressions for enchantability range calculation for every enchantment level. This property defines levels range to get some enchantment. Expressions parsing provided with [EvalEx](https://github.com/uklimaschewski/EvalEx) library.
 
-* **Type Changing**
+* **Type Management**
 
 Different enchantments can be applied to specific item groups (tools, armor, etc.) and you free to change it.
 
-* **Applicable Equipment Changing**
+* **Applicable Equipment Slots Management**
 
 Some effects will affect player only if enchanted item equipped at specific slot and you able to change applicable slots.
 
