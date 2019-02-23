@@ -2,6 +2,8 @@ Enchantment Control is utility designed for editing enchantment properties. It g
 
 _Supported MC versions: 1.12.2_
 
+**This is for both server and client**
+
 Features
 -----
 
@@ -43,7 +45,19 @@ Overwrite or add items blacklists or whitelists. Blacklisted items can't be ench
 
 This settings are individually for each enchantment and managed via json config, it will be created in mod configuration folder after first game start.
 
+Enchantment Control guaranteed to support any enchantment (vanilla or modded) customized behavior only for any _vanilla_ 
+mechanics (creative tabs, enchantment table, anvil, villager merchants, dungeon loot generators and etc.). If some mod provides custom mechanics over the enchantments it can ignore new logic (it is absolutely safe), so let me know and i will add support for it.
+
 Navigation
 -----
 
 [User Guide]()
+
+Technical Information
+-----
+
+This mod based on coremod and will apply bytecode transformations (using ASM lib) to some vanilla classes. It will not cause any damage to worlds and world data or change behavior not provided by mod features.
+
+All available settings based on enchantment properties and provided by custom enchantment wrapper and will not cause any performance problems. 
+
+Mod also supports configuration and settings loading from mod jar file. Look for instructions at user guide page.
