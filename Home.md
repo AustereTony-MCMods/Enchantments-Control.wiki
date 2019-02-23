@@ -12,19 +12,19 @@ Make enchantment unobtainable in survival mode.
 
 * **Renaiming** 
 
-Ability to set custom name, it can be easily localized it for any language without editing .lang files.
+Set custom name, it can be easily localized for any language without editing .lang files.
 
 * **Rarity Changing**
 
-Ability to change chances to obtain enchantment at enchantment table.
+Change chances to obtain enchantment at enchantment table.
 
 * **Levels Changing** 
 
-Ability to manage enchantment levels. You able to increase or decrease level amount. New levels will be fully supported (available in creative tab, can be aquired at enchanted table, stacked at anvil). 
+Manage enchantment levels. You able to increase or decrease level amount. New levels will be fully supported (available in creative tab, can be aquired at enchanted table, stacked at anvil). 
 
 * **Custom Enchantability Evaluations**
 
-Ability to setup custom expressions for enchantbility range calculation for every enchantment level. This property defines levels range to get some enchantment. Expressions parsing provided with [EvalEx](https://github.com/uklimaschewski/EvalEx) library.
+Setup custom expressions for enchantability range calculation for every enchantment level. This property defines levels range to get some enchantment. Expressions parsing provided with [EvalEx](https://github.com/uklimaschewski/EvalEx) library.
 
 * **Type Changing**
 
@@ -40,9 +40,9 @@ Overwrite or expand enchantment incompatibility settings.
 
 * **Compatible Items Management**
 
-Overwrite or add custom items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
+Overwrite or add items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
 
-All according properties managed via json config, which will be created in mod configuration folder after first game start.
+This settings are individually for each enchantment and managed via json config, it will be created in mod configuration folder after first game start.
 
 Navigation
 -----
