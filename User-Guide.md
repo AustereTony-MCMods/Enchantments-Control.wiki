@@ -91,7 +91,7 @@ Instruction:
 2. Set "name" to desired. It can be translation key (eg. "enchantment.digging") or just final name (eg. "Efficiency")
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
-To undo it just change "name" to default value.
+To reset it just change "name" to default value.
 
 ### Rarity Management
 
@@ -103,7 +103,7 @@ Instruction:
 2. Set "rarity" to one of available values. 
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
-To undo it just change "rarity" to default value.
+To reset it just change "rarity" to default value.
 
 ### Levels Management
 
@@ -114,7 +114,7 @@ Instruction:
 2. Set "max_lvl" to desired value. It is not recommended to change "min_lvl".
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
-To undo it just change "max_lvl" to default value.
+To reset it just change "max_lvl" to default value.
 
 ### Custom Enchantability Evaluations
 
@@ -125,29 +125,58 @@ in game code. If you want to setup custom evaluations:
 1. Open "enchantments.json" file and navigate to enchantment.
 2. Set "custom_evaluations" to "true". Now game will use expresiions defined in "min_ench_eval" and "max_ench_eval" for forenchantability range calculation for each enchantment level.
 3. Setup custom evaluations in "min_ench_eval" and "max_ench_eval". It must be math expressions only. Settings file containe examples of vanilla enchantability calculations for each enchantment.
+
 Also note there are some variables, which can be used in expressions:
 - "LVL" is enchantment level (available for _BOTH_ "min_ench_eval" and "max_ench_eval" expressions)
 - "MIN" minimum enchantability for this enchantment level (available for "max_ench_eval" expression _ONLY_)
-3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+4. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
 You can debug your expressions evaluations with "/ec eval /expression/", but you can use numbers only. Check evaluations after reloading ("/ec reload") with "/ec info /registry name/".
 
 See [EvalEx](https://github.com/uklimaschewski/EvalEx) readme have questions about available math operators and over.
-
 It is pretty easy, but if it is not clear enough, let me know and i may add examples.
+
+To reset it just change "custom_evaluations" to default "false" and enchantment will use its hardcoded expressions.
 
 ### Type Management
 
-Enchantments can be applied to specific item groups (tools, armor, etc.) and you free to change it.
+Enchantments can be applied to specific item groups (tools, armor, etc.) and you free to change it. Available types is: "ALL" (all items), "ARMOR" (any armor piece), "ARMOR_FEET" (boots only), "ARMOR_LEGS", "ARMOR_CHEST", "ARMOR_HEAD" "WEAPON", "DIGGER" (tools), "FISHING_ROD", "BREAKABLE" (anything with durability), "BOW" and "WEARABLE" (any accessories).
+
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Set "type" to one of available values. 
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+To reset it just change "type" to default value.
 
 ### Applicable Equipment Slots Management
 
-WIP
+Some effects will affect player only if enchanted item equipped at specific slot and you able to change applicable slots. Available values is: "", "", "", "", "", and "". You can use any of its combinations and them all (just use "ALL" instead of enumeration of all values).
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Change "equipment_slots" array. Add or remove values. 
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+To resetit just change "equipment_slots" to default value.
 
 ### Incompatible Enchantments Management
 
-WIP
+Overwrite or expand enchantment incompatibility settings.
+
+There are additional setting "incompat_mode", which defines would enchantment check its hardcoded base settings or EC setting only. So set it to:
+"0" - if enchantment should use both hardcoded settings and config setting
+"1" - use config settings only
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Change "incompatible" array. Add registry names of enchantments you want to make incompatibble with it.
+Note. You should also add this enchantment to "incompatible" array for defined inchantments to make incompatibility vise versa.
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+To reset it just change "incompat_mode" to "0" and clear "incompatible" array.
 
 ### Compatible Items Management
 
-WIP
+Overwrite or add items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
