@@ -19,16 +19,16 @@ Defines ability to use configuration commands. It is recommended to set it to "f
 
 3. **"custom_update_checker"**
 
-There are custom update checker with arhaic update messages on world join alon with forge checker. You can activate it, just set value to "true". Custom update checker will sned chat messages (if new version available) with detailed info: version, releasy type, revision.
+There are custom update checker with archaic update messages on world join along with forge checker. You can activate it, just set value to "true". Custom update checker will send chat messages (if new version available) with detailed info: version, releasy type, revision.
 
 4. **"enable_custom_localization"**
 
-Custom localization provided with additional json file, which can be enabled is this value set to "true". See more below.
+Custom localization provided with additional json file, which will be available if this value set to "true". See more below.
 
 External Custom Localization
 -----
 
-Mod supports custom localization injection, provided with "localization.json" file. It can be used to overwrite existing translation or provide new ones for any cases (you may overwrite vanilla translations and any mod translations for any value (any item name, inscription, etc.). No .lang files creation and editing!
+Mod supports custom localization injection, provided with "localization.json" file. It can be used to overwrite existing translation or provide new one for any cases (you may overwrite vanilla translations and any mod translations for any value (any item name, inscription, etc.). No .lang files creation and editing!
 
 In case of Enchantments Control functions it can be useful to provide localization for overwritten enchantment names.
 
