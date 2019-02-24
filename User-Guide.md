@@ -152,7 +152,7 @@ To reset it just change "type" to default value.
 
 ### Applicable Equipment Slots Management
 
-Some effects will affect player only if enchanted item equipped at specific slot and you able to change applicable slots. Available values is: "", "", "", "", "", and "". You can use any of its combinations and them all (just use "ALL" instead of enumeration of all values).
+Some effects will affect player only if enchanted item equipped at specific slot and you able to change applicable slots. Available values is: "MAINHAND", "OFFHAND", "FEET", "LEGS", "CHEST", and "HEAD". You can use any of its combinations and them all (just use "ALL" instead of enumeration of all values).
 
 Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
@@ -166,8 +166,8 @@ To resetit just change "equipment_slots" to default value.
 Overwrite or expand enchantment incompatibility settings.
 
 There are additional setting "incompat_mode", which defines would enchantment check its hardcoded base settings or EC setting only. So set it to:
-"0" - if enchantment should use both hardcoded settings and config setting
-"1" - use config settings only
+- "0" - if enchantment should use both hardcoded settings and config setting
+- "1" - use config settings only
 
 Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
@@ -182,8 +182,8 @@ To reset it just change "incompat_mode" to "0" and clear "incompatible" array.
 Overwrite or add items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
 
 There are additional setting "applicability_mode", which defines would enchantment check its hardcoded base settings or EC setting only. So set it to:
-"0" - if enchantment should use both hardcoded settings and config setting
-"1" - use config settings only
+- "0" - if enchantment should use both hardcoded settings and config setting
+- "1" - use config settings only
 
 Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
