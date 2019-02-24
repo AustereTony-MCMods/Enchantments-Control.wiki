@@ -21,7 +21,7 @@ Change chances to obtain enchantment at enchantment table.
 
 * **Levels Management** 
 
-Manage enchantment levels. You able to increase or decrease level amount. New levels will be fully supported (available in creative tab, can be aquired at enchanted table, stacked at anvil). 
+Manage enchantment levels. You able to increase or decrease level amount. New levels will be fully supported (available in creative tab, can be aquired at enchanted table, stacked at anvil, properties will be scaled). 
 
 * **Custom Enchantability Evaluations**
 
