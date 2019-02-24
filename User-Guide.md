@@ -3,6 +3,8 @@ Overview
 
 To configure enchantments "enchantments.json" file is used. It will be created after first game start and will contain base setting for all vanilla enchantments. Mod enchantments also can be managed, but you need to add them to config first. There are bunch of useful chat commands, some of them will help you add support for new enchantments.
 
+Enchantment configuration must be performed in _singleplayer_. Commands which affect "enchantments.json" file will be unaviable at dedicated server. Such measures should prevent desynchronization (settings file on client and server will be different) while settings debug. 
+
 Chat Commands
 -----
 
@@ -41,7 +43,7 @@ Will add base settings for unknown enchantments to "enchantments.json" file.
 
 * "/ec info /registry name/"
 
-Will show all infirmation about enchantment. You should provide its regstry name. Helpful while settings debug.
+Will show all infirmation about enchantment. You should provide its regstry name. Registry names will be shown along other info with "/ec list-all". Helpful while settings debug. 
 
 * "/ec eval /expression/"
 
@@ -52,7 +54,7 @@ More info will be provided in according instructions below.
 Enchantments Management
 -----
 
-Enchantment managed available via "enchantments.json" file.
+Enchantment managed available via "enchantments.json" file. You can reload settings ingame with "/ec reload" and check settings with "/ec info /enchantment registry name/".
 
 The structure:
 
@@ -76,29 +78,67 @@ Disabled enchantment will become unobtainable in survival mode, but still we ava
 Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
 2. Set "enabled" to "false".
-3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings. It will instantly affect gameplay.
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
 To enable enchantment just set "enabled" to "true".
 
 ### Renaiming
 
-WIP
+You can setup custom name aand even easily provide localization. Localization instructions available [here](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/Mod-Configuration#external-custom-localization).
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Set "name" to desired. It can be translation key (eg. "enchantment.digging") or just final name (eg. "Efficiency")
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+To undo it just change "name" to default value.
 
 ### Rarity Management
 
-WIP
+Change chances to obtain enchantment at enchantment table. You able to change it only in vanilla range.
+There are four rarity types: "COMMON", "UNCOMMON", "RARE" and "VERY_RARE". You should use this values only.
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Set "rarity" to one of available values. 
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+To undo it just change "rarity" to default value.
 
 ### Levels Management
 
-WIP
+You able to increase or decrease level amount. New levels will be fully supported (books will be available in creative tabs, can be aquired at enchanted table, stacked at anvil, properties will be scaled and etc.).
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Set "max_lvl" to desired value. It is not recommended to change "min_lvl".
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+To undo it just change "max_lvl" to default value.
 
 ### Custom Enchantability Evaluations
 
-WIP
+You can setup custom expressions for enchantability range calculation for every enchantment level. This property defines levels range to get some enchantment with specific level.
+
+File "enchantments.json" will contain same expressions, as used to calculate enchantability for this enchantments
+in game code. If you want to setup custom evaluations:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Set "custom_evaluations" to "true". Now game will use expresiions defined in "min_ench_eval" and "max_ench_eval" for forenchantability range calculation for each enchantment level.
+3. Setup custom evaluations in "min_ench_eval" and "max_ench_eval". It must be math expressions only. Settings file containe examples of vanilla enchantability calculations for each enchantment.
+Also note there are some variables, which can be used in expressions:
+- "LVL" is enchantment level (available for _BOTH_ "min_ench_eval" and "max_ench_eval" expressions)
+- "MIN" minimum enchantability for this enchantment level (available for "max_ench_eval" expression _ONLY_)
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+You can debug your expressions evaluations with "/ec eval /expression/", but you can use numbers only. Check evaluations after reloading ("/ec reload") with "/ec info /registry name/".
+
+See [EvalEx](https://github.com/uklimaschewski/EvalEx) readme have questions about available math operators and over.
+
+It is pretty easy, but if it is not clear enough, let me know and i may add examples.
 
 ### Type Management
 
-WIP
+Enchantments can be applied to specific item groups (tools, armor, etc.) and you free to change it.
 
 ### Applicable Equipment Slots Management
 
