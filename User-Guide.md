@@ -47,7 +47,7 @@ Will show all infirmation about enchantment. You should provide its regstry name
 
 * "/ec eval /expression/"
 
-Will evaluate provided expression. Used to debug custom enchantability evaluations. Expressions parsing provided with  library.
+Will evaluate provided expression. Used to debug custom enchantability evaluations. Expressions parsing provided with  EvalEx library.
 
 More info will be provided in according instructions below.
 
