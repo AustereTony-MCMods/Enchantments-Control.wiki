@@ -180,3 +180,15 @@ To reset it just change "incompat_mode" to "0" and clear "incompatible" array.
 ### Compatible Items Management
 
 Overwrite or add items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
+
+There are additional setting "applicability_mode", which defines would enchantment check its hardcoded base settings or EC setting only. So set it to:
+"0" - if enchantment should use both hardcoded settings and config setting
+"1" - use config settings only
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Set item list mode: "0" - blacklist, "1" - whitelist. 
+3. Change "items_list" array. Add items registry names.
+4. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+To reset it just change "applicability_mode" and "items_list_mode" to "0" and clear "items_list" array.
