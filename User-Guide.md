@@ -65,7 +65,14 @@ Enchantments Management
 
 ### Disabling Enchantments
 
-WIP
+Disabled enchantment will become unobtainable in survival mode, but still we available in creative tabs and with "/enchant" command.
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Set "enabled" to "false".
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings. It will instantly affect gameplay.
+
+To enable enchantment just set "enabled" to "true".
 
 ### Renaiming
 
