@@ -51,7 +51,9 @@ mechanics (creative tabs, enchantment table, anvil, villager merchants, dungeon 
 Navigation
 -----
 
-[User Guide]()
+[Mod Configuration](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/Mod-Configuration)
+
+[User Guide](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide)
 
 Technical Information
 -----
