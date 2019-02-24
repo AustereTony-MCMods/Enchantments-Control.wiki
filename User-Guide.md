@@ -29,7 +29,7 @@ Will clear "enchantments.json" file.
 
 * "/ec reload"
 
-Will reload settings from "enchantments.json" file. Most of the settings will be applied, but it recomended to restart game. Helpful while settings debug.
+Will reload settings from "enchantments.json" file. Most of the settings will be applied, but it recommended to restart game. Helpful while settings debug.
 
 * "/ec backup"
 
@@ -51,6 +51,12 @@ More info will be provided in according instructions below.
 
 Enchantments Management
 -----
+
+Enchantment managed available via "enchantments.json" file.
+
+The structure:
+
+![](https://github.com/AustereTony-MCMods/Enchantments-Control/blob/info/wiki/images/configs/enchantments.png)
 
 ### Navigation
 * [Disabling Enchantments](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantments)
