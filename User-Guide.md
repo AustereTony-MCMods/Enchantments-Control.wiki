@@ -60,6 +60,8 @@ The structure:
 
 ![](https://github.com/AustereTony-MCMods/Enchantments-Control/blob/info/wiki/images/configs/enchantments.png)
 
+**Important! The "id" value is enchantment registry name. It must not be changed!**
+
 ### Navigation
 * [Disabling Enchantments](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantments)
 * [Renaiming](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#renaiming)
