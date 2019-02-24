@@ -39,11 +39,11 @@ Will create timestamped "enchantments.json" file backup in mod config directory.
 
 Will add base settings for unknown enchantments to "enchantments.json" file.
 
-* "/ec info <registry name>"
+* "/ec info /registry name/"
 
 Will show all infirmation about enchantment. You should provide its regstry name. Helpful while settings debug.
 
-* "/ec eval <expression>"
+* "/ec eval /expression/"
 
 Will evaluate provided expression. Used to debug custom enchantability evaluations.
 
