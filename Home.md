@@ -60,4 +60,8 @@ This mod based on coremod and will apply bytecode transformations (using ASM lib
 
 All available settings based on enchantment properties and provided by custom enchantment wrapper and will not cause any performance problems. 
 
-Mod also supports configuration and settings loading from mod jar file. Look for instructions at user guide page.
+Mod also supports configuration and settings loading from mod jar file. Look for instructions at mod configuration page.
+
+## Data Sync
+
+In case usage at server and clients you must provide all edited(actual) configuration files to clients.
