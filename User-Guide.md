@@ -45,7 +45,7 @@ Will show all infirmation about enchantment. You should provide its regstry name
 
 * "/ec eval /expression/"
 
-Will evaluate provided expression. Used to debug custom enchantability evaluations.
+Will evaluate provided expression. Used to debug custom enchantability evaluations. Expressions parsing provided with  library.
 
 More info will be provided in according instructions below.
 
@@ -53,15 +53,15 @@ Enchantments Management
 -----
 
 ### Navigation
-* [Disabling Enchantments]()
-* [Renaiming]()
-* [Rarity Management]()
-* [Levels Management]()
-* [Custom Enchantability Evaluations]()
-* [Type Management]()
-* [Applicable Equipment Slots Management]()
-* [Incompatible Enchantments Management]()
-* [Compatible Items Management]()
+* [Disabling Enchantments](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantments)
+* [Renaiming](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#renaiming)
+* [Rarity Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#rarity-management)
+* [Levels Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#levels-management)
+* [Custom Enchantability Evaluations](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#custom-enchantability-evaluations)
+* [Type Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#type-management)
+* [Applicable Equipment Slots Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#applicable-equipment-slots-management)
+* [Incompatible Enchantments Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#incompatible-enchantments-management)
+* [Compatible Items Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#compatible-items-management)
 
 ### Disabling Enchantments
 
