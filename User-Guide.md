@@ -3,7 +3,7 @@ Overview
 
 To configure enchantments "enchantments.json" file is used. It will be created after first game start and will contain base setting for all vanilla enchantments. Mod enchantments also can be managed, but you need to add them to config first. There are bunch of useful chat commands, some of them will help you add support for new enchantments.
 
-Enchantment configuration must be performed in _singleplayer_. Commands which affect "enchantments.json" file will be unaviable at dedicated server. Such measures should prevent desynchronization (settings file on client and server will be different) while settings debug. 
+Enchantment configuration must be performed in _singleplayer_. Commands which affect "enchantments.json" file will be unaviable at dedicated server.
 
 Chat Commands
 -----
