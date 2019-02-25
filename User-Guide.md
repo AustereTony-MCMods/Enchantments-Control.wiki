@@ -72,6 +72,9 @@ The structure:
 * [Applicable Equipment Slots Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#applicable-equipment-slots-management)
 * [Incompatible Enchantments Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#incompatible-enchantments-management)
 * [Compatible Items Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#compatible-items-management)
+* [Treasure Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#treasure-property)
+* [Curse Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#curse-property)
+* [Disabling Enchantment for Books](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantment-for-books)
 
 ### Disabling Enchantments
 
