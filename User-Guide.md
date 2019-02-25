@@ -156,8 +156,8 @@ There are additional setting "incompat_mode", which defines would enchantment ch
 
 Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
-2. Change "incompatible" array. Add registry names of enchantments you want to make incompatibble with it.
-Note. You should also add this enchantment to "incompatible" array for defined inchantments to make incompatibility vise versa.
+2. Change "incompatible" array. Add registry names of enchantments you want to make incompatible with it.
+Note. You should also add this enchantment to "incompatible" array for defined enchantments to make incompatibility vise versa.
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
 ### Compatible Items Management
@@ -173,3 +173,32 @@ Instruction:
 2. Set item list mode: "0" - blacklist, "1" - whitelist. 
 3. Change "items_list" array. Add items registry names.
 4. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+### Treasure Property
+
+You able to change "treasure" flag for any enchantment.
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Change "treasure" flag as you wish. 
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+Treasure enchantments has doubled price, so if you want to disable it set "double_price" to "false". You also can double price for any non-treasure enchantment - just set value to "true".
+
+### Curse Property
+
+You can disable or enable "curse" property for any enchantment. 
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Change "curse" flag as you wish. 
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+### Disabling Enchantment for Books
+
+There are ability to disable or enable enchantment applicability for books.
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Change "allowed_on_books" flag as you wish. 
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
