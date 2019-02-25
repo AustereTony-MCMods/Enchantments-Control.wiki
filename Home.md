@@ -43,6 +43,18 @@ Overwrite or expand enchantment incompatibility settings.
 
 Overwrite or add items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
 
+* **Treasure Property**
+
+Set any enchantment as treasure enchantment, or disable this property for such enchantments. You also can disable doubled price for treasure enchantments at villager merchants.
+
+* **Curse Property**
+
+Set any enchantment as curse.
+
+* **Disabling Enchantment for Books**
+
+Ability to enable or disable enchantments applicability to books.
+
 This settings are individually for each enchantment and managed via json config, it will be created in mod configuration folder after first game start.
 
 Enchantment Control guaranteed to support any enchantment (vanilla or modded) customized behavior only for any _vanilla_ 
