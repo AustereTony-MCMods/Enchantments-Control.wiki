@@ -54,7 +54,7 @@ More info will be provided in according instructions below.
 Enchantments Management
 -----
 
-Enchantment managed available via "enchantments.json" file. You can reload settings ingame with "/ec reload" and check settings with "/ec info /enchantment registry name/".
+Enchantments management available via "enchantments.json" file. You can reload settings ingame with "/ec reload" and check settings individually with "/ec info /enchantment registry name/".
 
 The structure:
 
@@ -78,7 +78,7 @@ The structure:
 
 ### Disabling Enchantments
 
-Disabled enchantment will become unobtainable in survival mode, but still we available in creative mode and with "/enchant" command.
+Disabled enchantment will become unobtainable in survival mode, but still will be available in creative mode and with "/enchant" command.
 
 Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
@@ -205,3 +205,14 @@ Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
 2. Change "allowed_on_books" flag as you wish. 
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+### Description
+
+Descriptions will be shown in enchanted books tooltips and enchanted items tooltips. Tooltips configuration available via "config.json", see more info at mod configuration page.
+
+Instruction:
+1. Open "enchantments.json" file and navigate to enchantment.
+2. Change "description" array. You can add comma separated lines and the will be shown as separate lines in tooltip.
+3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+Keep in mind json syntax, or game will crash on start.
