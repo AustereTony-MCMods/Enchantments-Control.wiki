@@ -51,7 +51,7 @@ Set any enchantment as treasure enchantment, or disable this property for such e
 
 Set any enchantment as curse.
 
-* **Disabling Enchantment for Books**
+* **Applicability for Books Management**
 
 Ability to enable or disable enchantments applicability to books.
 
