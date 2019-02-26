@@ -75,6 +75,7 @@ The structure:
 * [Treasure Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#treasure-property)
 * [Curse Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#curse-property)
 * [Disabling Enchantment for Books](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantment-for-books)
+* [Description for Enchantments](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#description)
 
 ### Disabling Enchantments
 
