@@ -9,6 +9,10 @@ The structure:
 
 ### Settings
 
+**Main**
+
+Main settings.
+
 1. **"external_config"**
 
 Not used in external config. Defines which files will be used for mod init - external or internal. There are internal configs in mod jar in "/assets/enchcontrol/" folder. You can use it instead external configuration, more info below.
@@ -24,6 +28,38 @@ There are custom update checker with archaic update messages on world join along
 4. **"enable_custom_localization"**
 
 Custom localization provided with additional json file, which will be available if this value set to "true". See more below.
+
+**Tooltips**
+
+Tooltips settings.
+
+1. **"enabled"**
+
+If "true" tooltips with enchantment description for enchanted books and items will be shown.
+
+2. **"show_splitter"**
+
+Separator line will be shown between multiple enchantment descriptions.
+
+3. **"allow_for_books"**
+
+If "true" description will be shown for enchanted books.
+
+4. **"allow_for_items"**
+
+If "true" description will be shown for enchanted items.
+
+5. **"show_domain"**
+
+If "true" description also will contain mod name which add this enchantment.
+
+**Mod Support**
+
+Different mods enchantments mechanics support.
+
+1. **"thermal_expansion"**
+
+If "true" recipes for "Arcane Ensorcellator" with disabled enchantments will be unavailable. 
 
 External Custom Localization
 -----
