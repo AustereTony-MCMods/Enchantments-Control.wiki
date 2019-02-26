@@ -213,7 +213,7 @@ Descriptions will be shown in enchanted books tooltips and enchanted items toolt
 
 Instruction:
 1. Open "enchantments.json" file and navigate to enchantment.
-2. Change "description" array. You can add comma separated lines and the will be shown as separate lines in tooltip.
+2. Change "description" array. Every separate line will be displayed as new line in tooltip.
 
 Note: you can use translation keys instead of actual description and when localize it. Localization instructions available [here](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/Mod-Configuration#external-custom-localization).
 
