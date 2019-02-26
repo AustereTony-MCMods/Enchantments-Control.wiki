@@ -10,16 +10,16 @@ Chat Commands
 
 Available commands can be displayed with "/ec help". Command list:
 
-* "/ec list-all"
+* "/ec list-all /arg/"
 
-Will show in chat list of all existing enchantments with domain, localized name and registry name. Enchantments will be ordered by domains (mod names). 
+Will show in chat list of all existing enchantments with domain, localized name and registry name. Enchantments will be ordered by domains (mod names). Available args: "-r" (shown registry name for each enchantment) and "-nr" (don't show registry names).
 
 * "/ec file-all"
 
 Will create file in config folder with all existing enchantments list. Enchantments will be ordered by domains (mod names). It is helpful if enchantment list not fits available chat history size (list may be cutted).
-* "/ec list-unknown"
+* "/ec list-unknown /arg/"
 
-Will show list of all unknown enchantments - probably modded ones, which absent in "enchantments.json" file.
+Will show list of all unknown enchantments - probably modded ones, which absent in "enchantments.json" file. Available args: "-r" (shown registry name for each enchantment) and "-nr" (don't show registry names).
 
 * "/ec file-unknown"
 
@@ -74,7 +74,7 @@ The structure:
 * [Compatible Items Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#compatible-items-management)
 * [Treasure Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#treasure-property)
 * [Curse Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#curse-property)
-* [Disabling Enchantment for Books](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantment-for-books)
+* [Applicability for Books Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantment-for-books)
 * [Description for Enchantments](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#description)
 
 ### Disabling Enchantments
