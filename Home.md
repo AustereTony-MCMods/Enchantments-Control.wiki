@@ -55,6 +55,10 @@ Set any enchantment as curse.
 
 Ability to enable or disable enchantments applicability to books.
 
+* **Descriptions for Enchantments**
+
+Ability to setup description for any enchantment. It will be shown in enchanted books tooltips and enchanted items tooltips.
+
 This settings are individually for each enchantment and managed via json config, it will be created in mod configuration folder after first game start.
 
 Enchantment Control guaranteed to support any enchantment (vanilla or modded) customized behavior only for any _vanilla_ 
