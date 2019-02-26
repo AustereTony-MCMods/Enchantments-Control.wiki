@@ -66,7 +66,7 @@ External Custom Localization
 
 Mod supports custom localization injection, provided with "localization.json" file. It can be used to overwrite existing translation or provide new one for any cases (you may overwrite vanilla translations and any mod translations for any value (any item name, inscription, etc.). No .lang files creation and editing!
 
-In case of Enchantments Control functions it can be useful to provide localization for overwritten enchantment names.
+In case of Enchantments Control functions it can be useful to provide localization for overwritten enchantment names or for descriptions.
 
 ### Usage
 
