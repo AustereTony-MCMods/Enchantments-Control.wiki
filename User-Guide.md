@@ -198,7 +198,7 @@ Instruction:
 2. Change "curse" flag as you wish. 
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
-### Disabling Enchantment for Books
+### Applicability for Books Management
 
 There are ability to disable or enable enchantment applicability for books.
 
@@ -207,7 +207,7 @@ Instruction:
 2. Change "allowed_on_books" flag as you wish. 
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
-### Description
+### Description for Enchantments
 
 Descriptions will be shown in enchanted books tooltips and enchanted items tooltips. Tooltips configuration available via "config.json", see more info at mod configuration page.
 
