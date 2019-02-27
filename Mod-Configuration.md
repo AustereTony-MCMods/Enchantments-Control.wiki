@@ -113,7 +113,7 @@ The structure:
 
 ![](https://github.com/AustereTony-MCMods/Enchantments-Control/blob/info/wiki/images/configs/localization.png)
 
-Usage is very easy. If you need to overwrite some translation for some language you need:
+Usage is very easy. If you need to add translation for some language you need:
 1. Add language block (json objects array). Block key is language code in lower case. Just see the picture.
 2. Add "translation line" (json object) to language block. It should contain pair of objects: "key" and "value".
 "key" is translation key, "value" - localized value.
