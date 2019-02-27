@@ -87,11 +87,11 @@ Different mods enchantments mechanics support.
 
 1. **"use_ed_description"**
 
-Enchantments Control will use enchantment description from any mod, which provides ED descriptions (only if EC config doesn't contain description for enchantment).
+Enchantments Control will use enchantment description from any mod, which provides Enchantment Descriptions Mod descriptions (only if EC config doesn't contain description for enchantment).
 
 2. **"load_description_to_ed"**
 
-If EC config contains descriptions for some enchantments it will be used by ED (only if there is no description, provided for ED). 
+If EC config contains descriptions for some enchantments it will be used by Enchantment Descriptions Mod (only if there is no description, provided for ED). 
 
 3. **"thermal_expansion"**
 
