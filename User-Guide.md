@@ -51,6 +51,11 @@ Will evaluate provided expression. Used to debug custom enchantability evaluatio
 
 More info will be provided in according instructions below.
 
+Modded Enchantments Support
+-----
+
+EC config contains only vanilla enchantments by default. To add modded enchantments to config type "/ec update". 
+
 Enchantments Management
 -----
 
@@ -74,7 +79,7 @@ The structure:
 * [Compatible Items Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#compatible-items-management)
 * [Treasure Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#treasure-property)
 * [Curse Property](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#curse-property)
-* [Applicability for Books Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#disabling-enchantment-for-books)
+* [Applicability for Books Management](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#applicability-for-books-management)
 * [Description for Enchantments](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/User-Guide#description)
 
 ### Disabling Enchantments
@@ -141,6 +146,8 @@ Instruction:
 2. Set "type" to one of available values. 
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
+Enchantments Control supports custom (non-vanilla) enchantment types initialization. This feature available only if mod what adds custom types is loaded.
+
 ### Applicable Equipment Slots Management
 
 Some effects will affect player only if enchanted item equipped at specific slot and you able to change applicable slots. Available values is: "MAINHAND", "OFFHAND", "FEET", "LEGS", "CHEST", and "HEAD". You can use any of its combinations and them all (just use "ALL" instead of enumeration of all values).
@@ -164,6 +171,10 @@ Instruction:
 Note. You should also add this enchantment to "incompatible" array for defined enchantments to make incompatibility vise versa.
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
+Example:
+
+![](https://github.com/AustereTony-MCMods/Enchantments-Control/blob/info/wiki/images/examples/incompatible_list.png)
+
 ### Compatible Items Management
 
 Overwrite or add items blacklists or whitelists. Blacklisted items can't be enchanted and only whitelisted items can be enchanted.
@@ -177,6 +188,10 @@ Instruction:
 2. Set item list mode: "0" - blacklist, "1" - whitelist. 
 3. Change "items_list" array. Add items registry names.
 4. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+Example:
+
+![](https://github.com/AustereTony-MCMods/Enchantments-Control/blob/info/wiki/images/examples/item_list.png)
 
 ### Treasure Property
 
@@ -218,5 +233,9 @@ Instruction:
 Note: you can use translation keys instead of actual description and when localize it. Localization instructions available [here](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/Mod-Configuration#external-custom-localization).
 
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
+
+Example (translation key used):
+
+![](https://github.com/AustereTony-MCMods/Enchantments-Control/blob/info/wiki/images/examples/description.png)
 
 Keep in mind json syntax, or game will crash on start.
