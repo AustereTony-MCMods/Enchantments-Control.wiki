@@ -29,6 +29,34 @@ There are custom update checker with archaic update messages on world join along
 
 Custom localization provided with additional json file, which will be available if this value set to "true". See more below.
 
+**Tweaks**
+
+Improvements for enchantments.
+
+1. **"roman_numerals"**
+
+EC uses automatic conversion to roman numerals - now it capable to display any value properly. If set to "false" standard numbers will be displayed instead of roman numerals.
+
+2. **"enchantment_table_level_cap"**
+
+Defines maximum level of enchantment available at enchantment table. Useful only if enchantment level is increased with config.
+
+3.**"anvil_level_cap"**
+
+Defines maximum level of enchantment which can be stacked an anvil. Useful only if enchantment level is increased with config.
+
+4. **"merchant_deals_level_cap"**
+
+Defines maximum level of enchantment available from villager merchants. Useful only if enchantment level is increased with config.
+
+5. **"dungeon_loot_level_cap"**
+
+Defines maximum level of enchantment which can be spawned in chest. Useful only if enchantment level is increased with config.
+
+6. **"creative_tab_level_cap"**
+
+Defines amount of enchanted books for enchantment displayed at overall creative tab. Useful only if enchantment level is increased with config.
+
 **Tooltips**
 
 Tooltips settings.
@@ -57,7 +85,15 @@ If "true" description also will contain mod name which add this enchantment.
 
 Different mods enchantments mechanics support.
 
-1. **"thermal_expansion"**
+1. **"use_ed_description"**
+
+Enchantments Control will use enchantment description from any mod, which provides ED descriptions (only if EC config doesn't contain description for enchantment).
+
+2. **"load_description_to_ed"**
+
+If EC config contains descriptions for some enchantments it will be used by ED (only if there is no description, provided for ED). 
+
+3. **"thermal_expansion"**
 
 If "true" recipes for "Arcane Ensorcellator" with disabled enchantments will be unavailable. 
 
@@ -79,7 +115,7 @@ The structure:
 
 Usage is very easy. If you need to overwrite some translation for some language you need:
 1. Add language block (json objects array). Block key is language code in lower case. Just see the picture.
-2. Add "translation line" (json object) to language block. It should contain pair of keys: "key" and "value".
+2. Add "translation line" (json object) to language block. It should contain pair of objects: "key" and "value".
 "key" is translation key, "value" - localized value.
 3. Save changes.
 
