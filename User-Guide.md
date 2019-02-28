@@ -91,6 +91,8 @@ Instruction:
 2. Set "enabled" to "false".
 3. Save changes and restart game (recommended). You also can type "/ec reload" to reload settings for debug. It should instantly affect gameplay.
 
+If you want to hide enchantment on item set "hide_on_item" to "true". If you want to hide enchantment on enchanted book set "hide_on_book" to "true".
+
 ### Renaiming
 
 You can setup custom name and even easily provide localization. Localization instructions available [here](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/Mod-Configuration#external-custom-localization).
