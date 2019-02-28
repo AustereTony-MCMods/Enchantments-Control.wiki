@@ -25,7 +25,7 @@ Defines ability to use configuration commands. It is recommended to set it to "f
 
 There are custom update checker with archaic update messages on world join along with forge checker. You can activate it, just set value to "true". Custom update checker will send chat messages (if new version available) with detailed info: version, releasy type, revision.
 
-4. **"enable_custom_localization"**
+4. **"custom_localization"**
 
 Custom localization provided with additional json file, which will be available if this value set to "true". See more below.
 
@@ -33,27 +33,35 @@ Custom localization provided with additional json file, which will be available 
 
 Improvements for enchantments.
 
-1. **"roman_numerals"**
+1. **"hide_curses"**
+
+Cursed enchantments will be removed from tooltips and description (if enabled).
+
+2. **"notify_cursed"**
+
+If curses hidden, and item enchanted with curse enchantments and this set to "true" item tooltip will contain "Cursed" hint.
+
+3. **"roman_numerals"**
 
 EC uses automatic conversion to roman numerals - now it capable to display any value properly. If set to "false" standard numbers will be displayed instead of roman numerals.
 
-2. **"enchantment_table_level_cap"**
+4. **"enchantment_table_level_cap"**
 
 Defines maximum level of enchantment available at enchantment table. Useful only if enchantment level is increased with config.
 
-3.**"anvil_level_cap"**
+5. **"anvil_level_cap"**
 
 Defines maximum level of enchantment which can be stacked an anvil. Useful only if enchantment level is increased with config.
 
-4. **"merchant_deals_level_cap"**
+6. **"merchant_deals_level_cap"**
 
 Defines maximum level of enchantment available from villager merchants. Useful only if enchantment level is increased with config.
 
-5. **"dungeon_loot_level_cap"**
+7. **"dungeon_loot_level_cap"**
 
 Defines maximum level of enchantment which can be spawned in chest. Useful only if enchantment level is increased with config.
 
-6. **"creative_tab_level_cap"**
+8. **"creative_tab_level_cap"**
 
 Defines amount of enchanted books for enchantment displayed at overall creative tab. Useful only if enchantment level is increased with config.
 
@@ -63,21 +71,29 @@ Tooltips settings.
 
 1. **"enabled"**
 
-If "true" tooltips with enchantment description for enchanted books and items will be shown.
+If "true" enchanted items and books tolltips will contain enchantments description. You should provide description via "enchantments.json". Also mod will use description provided for Enchantment Descriptions Mod.
 
-2. **"show_splitter"**
+2. **"show_hint"**
 
-Separator line will be shown between multiple enchantment descriptions.
+If "true" hint about key to press to display descriptions will be displayed on tooltip.
 
-3. **"allow_for_books"**
+3. **"location"**
+
+If "0" - show descriptions after enchantment names, if "1" show descriptions in the end of tooltip.
+
+4. **"separator"**
+
+Separator is line between multiple descriptions. Shows defined symbols as separator line, if set to "" separator will absent.
+
+5. **"for_books"**
 
 If "true" description will be shown for enchanted books.
 
-4. **"allow_for_items"**
+6. **"for_items"**
 
 If "true" description will be shown for enchanted items.
 
-5. **"show_domain"**
+7. **"show_domain"**
 
 If "true" description also will contain mod name which add this enchantment.
 
@@ -85,11 +101,11 @@ If "true" description also will contain mod name which add this enchantment.
 
 Different mods enchantments mechanics support.
 
-1. **"use_ed_description"**
+1. **"load_enchantment_descriptions_desc"**
 
 Enchantments Control will use enchantment description from any mod, which provides Enchantment Descriptions Mod descriptions (only if EC config doesn't contain description for enchantment).
 
-2. **"load_description_to_ed"**
+2. **"upload_desc_to_enchantment_descriptions"**
 
 If EC config contains descriptions for some enchantments it will be used by Enchantment Descriptions Mod (only if there is no description, provided for ED). 
 
