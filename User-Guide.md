@@ -137,7 +137,9 @@ Also note there are some variables, which can be used in expressions:
 
 You can debug your expressions evaluations with "/ec eval /expression/", but you can use numbers only. Check calculated values after reloading ("/ec reload") with "/ec info /registry name/".
 
-See [EvalEx](https://github.com/uklimaschewski/EvalEx) readme if you have questions about available math operators and over. It is pretty easy, but if it is not clear enough, let me know and i may add examples.
+See [EvalEx](https://github.com/uklimaschewski/EvalEx) readme if you have questions about available math operators and over. 
+
+Examples can be found at additional page: [Custom Enchantability Evaluations](https://github.com/AustereTony-MCMods/Enchantments-Control/wiki/Custom-Enchantability-Evaluations)
 
 ### Type Management
 
