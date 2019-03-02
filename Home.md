@@ -23,7 +23,7 @@ Change chances to obtain enchantment at enchantment table.
 
 Manage enchantment levels. You able to increase or decrease level amount. New levels will be fully supported (available in creative tab, can be aquired at enchanted table, stacked at anvil, properties will be scaled). 
 
-* **Custom Enchantability Evaluations**
+* **Custom Enchantability Evaluations (Experience Cost Calculation)**
 
 Setup custom expressions for enchantability range calculation for every enchantment level. This property defines levels range to get some enchantment. Expressions parsing provided with [EvalEx](https://github.com/uklimaschewski/EvalEx) library.
 
